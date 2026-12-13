@@ -1,0 +1,10 @@
+{
+  "description": "An accessible bilingual learning platform for children with dyslexia or visual impairments, offering voice-guided lessons, interactive exercises, progress tracking, and English group sessions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+/frontend/node_modules/
+env/
+venv/
+ENV/
+.env
+
+# Database & Vector Stores
+*.sqlite3
+*.db
+rag_engine/knowledge_base/index/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+.env
+backend/wusool.db
+backend/static/audio/*
+backend/temp_uploads/*
+ai_voice/temp/
+frontend/extracted/
+__pycache__/
+*.pyc
